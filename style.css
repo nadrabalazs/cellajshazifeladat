@@ -4,7 +4,8 @@ body{
 table{
     justify-self: center;
     border: 5px solid rgb(37, 3, 3);
-    background-color: antiquewhite;
+    background-color: gray;
+    margin-bottom: 10px;
 }
 #configuration_container{
     border: 5px solid black;
@@ -25,4 +26,13 @@ td{
     color: black;
     font-weight: bold;
     padding: 5px;
+}
+
+th {
+    background-color: rgb(45, 45, 85);
+    color: white;
+    font-weight: bold;
+    padding: 10px;
+    text-transform: uppercase;
+    min-width: 50px;
 }

@@ -1,24 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>I'm placing blocks and....</title>
+    <title>😺🎄</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div id="configuration_container">
         <label for="rows">Sorok száma: </label>
-        <input type="number" name="rows" id="rows" value="8">
+        <input type="number" name="rows" id="rows" value="2">
 
         <label for="columns">Oszlopok száma: </label>
-        <input type="number" name="columns" id="columns" value="5">
+        <input type="number" name="columns" id="columns" value="3">
 
         <br>
 
-        <input type="checkbox" name="collapse" id="collapse" value="true">
+        <input type="checkbox" name="collapse" id="collapse" value="true" checked>
         <label for="collapse"> cellák összezárása</label>
 
+        <br>
+        <input type="checkbox" name="kiemeles" id="kiemeles" value="true">
+        <label for="highlight"> Sor/Oszlop kiemelés</label>
 
         <br>
         <label for="border_width">Keret vastagsága</label>
@@ -27,11 +32,13 @@
 
 
         <br>
-        <button onclick="AddTable()">Felvesz</button>
+        <input type="button" value="Felvesz" onclick="AddTable()">
+        <input type="button" value="Törlés" onclick="Delete()">
 
     </div>
     <div id="container"></div>
 
     <script src="index.js"></script>
 </body>
+
 </html>
